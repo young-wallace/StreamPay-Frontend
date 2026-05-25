@@ -8,6 +8,8 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parent
 PNG_PATH = ROOT / "chart-sparkline-kit-overview.png"
 PNG_STATES_PATH = ROOT / "chart-sparkline-kit-states-a11y.png"
